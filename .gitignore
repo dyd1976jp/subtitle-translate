@@ -1,0 +1,65 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+env/
+venv/
+ENV/
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+
+# Virtual environments
+.venv/
+venv/
+ENV/
+env/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.DS_Store
+
+# Project specific
+output/
+*.mp4
+*.mp3
+*.wav
+*.srt
+*.vtt
+*.ass
+models/
+.cache/
+
+# Configuration (keep templates)
+config.toml
+!config.toml.example
+
+# Dictionaries (keep templates)
+dictionaries/*.json
+!dictionaries/example.json
+
+# Logs
+*.log
+logs/
+
+# Temp files
+tmp/
+temp/
