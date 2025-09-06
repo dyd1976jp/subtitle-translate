@@ -4,7 +4,7 @@ status: backlog
 created: 2025-09-06T09:48:14Z
 progress: 0%
 prd: .claude/prds/subtitle-translate.md
-github: [Will be updated when synced to GitHub]
+github: https://github.com/dyd1976jp/subtitle-translate/issues/1
 ---
 
 # Epic: subtitle-translate
@@ -181,16 +181,16 @@ High-level task categories (aiming for minimal complexity):
 
 ## Tasks Created
 
-- [ ] 001.md - Foundation Setup (parallel: true)
-- [ ] 002.md - Configuration & Dictionary Management (parallel: false)
-- [ ] 003.md - Audio Extraction Module (parallel: false)
-- [ ] 004.md - Whisper Integration (parallel: true)
-- [ ] 005.md - LLM Provider Abstraction (parallel: true)
-- [ ] 006.md - Translation Module (parallel: false)
-- [ ] 007.md - Correction & Summarization Modules (parallel: true)
-- [ ] 008.md - CLI Commands & Batch Processing (parallel: false)
-- [ ] 009.md - Testing & Documentation (parallel: false)
-- [ ] 010.md - Docker & Deployment (parallel: false)
+- [ ] #2 - Foundation Setup (parallel: true)
+- [ ] #3 - Configuration & Dictionary Management (parallel: false)
+- [ ] #4 - Audio Extraction Module (parallel: false)
+- [ ] #5 - Whisper Integration (parallel: true)
+- [ ] #6 - LLM Provider Abstraction (parallel: true)
+- [ ] #7 - Translation Module (parallel: false)
+- [ ] #8 - Correction & Summarization Modules (parallel: true)
+- [ ] #9 - CLI Commands & Batch Processing (parallel: false)
+- [ ] #10 - Testing & Documentation (parallel: false)
+- [ ] #11 - Docker & Deployment (parallel: false)
 
 Total tasks: 10
 Parallel tasks: 4
